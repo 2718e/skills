@@ -1,6 +1,6 @@
 ---
 name: baseline-build
-description: Implement a requested change with verification and a bounded independent review/fix cycle.
+description: Implement a change with verification and a bounded independent review/fix cycle. Use for larger or complex changes, or when user specifically requests to build with indpendent review cycle.
 ---
 
 # Build with review

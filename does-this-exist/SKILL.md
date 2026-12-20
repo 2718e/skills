@@ -12,7 +12,7 @@ Do some research to check if someone else has already built something that we co
 
 ## Guidelines
 
-Some concerns beyond Whether or not something already exists that are also relevant to if we might want to use it
+Some concerns beyond Whether or not something already exists that are also relevant to if we might want to use it:
 
 1. Can it be built on top of it or customised? e.g. is it open source? is it designed in an extensible way?
 
